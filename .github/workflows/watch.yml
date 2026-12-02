@@ -25,7 +25,6 @@ jobs:
           MATCH_NO: ${{ vars.MATCH_NO }}
           BUY_WORDS: ${{ vars.BUY_WORDS }}
           WINDOW: ${{ vars.WINDOW }}
-          DEBUG: "1"
         run: python watcher.py
       - name: Stop after alert
         if: hashFiles('released.flag') != ''
