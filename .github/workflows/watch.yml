@@ -7,6 +7,10 @@ on:
 permissions:
   actions: write
 
+concurrency:
+  group: ticket-watch
+  cancel-in-progress: false
+
 jobs:
   check:
     runs-on: ubuntu-latest
